@@ -1,0 +1,6 @@
+id,filename,source,width,height,viewBox,path_count,element_count,group_count,transform_count,has_animation,has_text,has_gradient,has_clip_path,color_count,unique_colors,complexity_score,file_size_bytes,license,category,subcategory,tags,validation_status,validation_errors,validation_warnings
+svg_00001,animated.svg,sample_svgs,120,120,0 0 120 120,0,21,1,0,True,False,True,False,4,#7209b7|#e9ecef|#f72585|white,0.001,2330,unknown,animation,motion-graphic,animation|square|simple|animated|gradient|no-paths,valid,,
+svg_00002,arrow.svg,sample_svgs,24,24,0 0 24 24,2,3,0,0,False,False,False,False,1,#1a1a2e,0.004,358,unknown,icon,ui-icon,icon|square|simple|arrow|few-paths,valid,,
+svg_00003,chart.svg,sample_svgs,200,160,0 0 200 160,0,15,0,0,False,True,False,False,5,#3a86ff|#4361ee|#495057|#6c757d|#f8f9fa,0.0,1546,unknown,chart,data-chart,chart|wide|simple|has-text|no-paths,valid,,
+svg_00004,illustration.svg,sample_svgs,400,300,0 0 400 300,15,45,9,6,False,False,True,True,10,#0077b6|#0d1b2a|#1b4332|#2d6a4f|#3d2b1f|#40916c|#4a4e69|#90e0ef|#ffd166|white,0.045,2966,unknown,illustration,vector-art,illustration|wide|simple|gradient|clipping|multi-path,valid,,
+svg_00005,logo.svg,sample_svgs,100,100,0 0 100 100,2,4,0,0,False,False,False,False,2,#0d1b2a|#e63946,0.004,529,unknown,icon,ui-icon,icon|square|simple|logo|few-paths,valid,,
